@@ -1,5 +1,11 @@
 fileVersion: 1
 id: "19"
-mappingDefinitions: {}
+mappingDefinitions:
+  SRC:
+    database: PC_COALESCE_DB
+    schema: PUBLIC
+  WORK:
+    database: PC_COALESCE_DB
+    schema: TEST
 name: TESTING
 type: Environment

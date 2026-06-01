@@ -1,5 +1,11 @@
 fileVersion: 1
 id: "20"
-mappingDefinitions: {}
+mappingDefinitions:
+  SRC:
+    database: PC_COALESCE_DB
+    schema: PUBLIC
+  WORK:
+    database: PC_COALESCE_DB
+    schema: PROD
 name: PRODUCTION
 type: Environment
